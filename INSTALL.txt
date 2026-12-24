@@ -1,4 +1,4 @@
-CHOCOLATE & BEIGE GITHUB PROFILE
+MIDNIGHT + AMBER GITHUB PROFILE
 
 1. Replace the profile repository README.md with this README.md.
 2. Copy the assets/ directory into the repository root, preserving its name.
@@ -9,6 +9,6 @@ The README expects these paths: assets/header.svg, assets/bento.svg, assets/divi
 The snake workflow publishes github-snake.svg and github-snake-dark.svg to the output branch.
 
 PALETTE (3 colors)
-#2B1B14 chocolate: surfaces
-#D98A4E copper: borders, accents, highlights
-#F5EBDD cream: primary and secondary text (opacity for hierarchy)
+#0E1726 midnight navy: surfaces
+#F59E0B signal amber: borders, accents, highlights
+#F1F5F9 cool ivory: primary and secondary text (opacity for hierarchy)
