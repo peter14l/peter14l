@@ -1,127 +1,95 @@
-<div align="center">
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Shreyas Sengupta, systems and cross-platform developer, ECE, Kolkata" /></p>
 
-<img src="assets/header.svg" alt="Shreyas Sengupta — Systems & Cross-Platform Developer" width="100%">
+<p align="center"><img src="https://img.shields.io/badge/Rust-493024?style=for-the-badge&logo=rust&logoColor=F5EBDD" alt="Rust" /> <img src="https://img.shields.io/badge/C++-735F50?style=for-the-badge&logo=cplusplus&logoColor=F5EBDD" alt="C++" /> <img src="https://img.shields.io/badge/Flutter-8B6B50?style=for-the-badge&logo=flutter&logoColor=F5EBDD" alt="Flutter" /> <img src="https://img.shields.io/badge/Kotlin-A47755?style=for-the-badge&logo=kotlin&logoColor=F5EBDD" alt="Kotlin" /> <img src="https://img.shields.io/badge/Python-493024?style=for-the-badge&logo=python&logoColor=F5EBDD" alt="Python" /> <img src="https://img.shields.io/badge/Supabase-735F50?style=for-the-badge&logo=supabase&logoColor=F5EBDD" alt="Supabase" /></p>
 
-<a href="https://github.com/peter14l">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=493024&center=true&vCenter=true&width=720&height=44&lines=B.Tech+ECE+%40+St.+Xavier's+University%2C+Kolkata;Systems+%26+Cross-Platform+Developer;Rust+%7C+C%2B%2B+%7C+Flutter+%7C+Kotlin+%7C+Python;Security-First+AI-Assisted+Engineering" alt="Typing animation">
-</a>
-
-<p>
-  <img src="https://img.shields.io/badge/Rust-493024?style=for-the-badge&logo=rust&logoColor=F5EBDD" alt="Rust">
-  <img src="https://img.shields.io/badge/C++-735F50?style=for-the-badge&logo=cplusplus&logoColor=F5EBDD" alt="C++">
-  <img src="https://img.shields.io/badge/Flutter-8B6B50?style=for-the-badge&logo=flutter&logoColor=FFFFFF" alt="Flutter">
-  <img src="https://img.shields.io/badge/Kotlin-A47755?style=for-the-badge&logo=kotlin&logoColor=FFFFFF" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Python-493024?style=for-the-badge&logo=python&logoColor=F5EBDD" alt="Python">
-  <img src="https://img.shields.io/badge/Supabase-735F50?style=for-the-badge&logo=supabase&logoColor=F5EBDD" alt="Supabase">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2B1B14?style=for-the-badge&logo=githubactions&logoColor=F5EBDD" alt="GitHub Actions">
+<p align="center">
+  <code><a href="#1--general-description">Description</a></code> ·
+  <code><a href="#2--block-diagram">Block diagram</a></code> ·
+  <code><a href="#3--latest-fabrication-lot">Latest lot</a></code> ·
+  <code><a href="#4--fault-analysis">Debug me</a></code> ·
+  <code><a href="#5--telemetry">Telemetry</a></code> ·
+  <code><a href="#6--ordering-information">Contact</a></code>
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%">
 
-<img src="assets/bento.svg" alt="About Shreyas Sengupta: B.Tech ECE at St. Xavier's University Kolkata, Rust, C++, Flutter, Kotlin, Python developer" width="100%">
+<img src="assets/divider.svg" width="100%" alt="" />
 
-</div>
+## 1 · General Description
 
-<!-- GEO & SEO Crawlable Summary Block (Cleanly matches your theme while making your profile indexable by AI & Search) -->
-> **About Me:** I am an 18-year-old software engineer and B.Tech Electronics and Communication Engineering (ECE) student at **St. Xavier's University, Kolkata**, with 2.5 years of hands-on experience building cross-platform applications and low-level system utilities across **Rust, C, C++, C#, Python, Flutter, Kotlin, and React Native**. 
-> 
-> **Engineering Philosophy:** *Beyond Blind Vibe Coding* — I leverage AI-assisted workflows and CLI agents as velocity multipliers while maintaining rigorous manual code ownership, auditing codebases to eliminate security vulnerabilities, memory leaks, and architectural anti-patterns before production.
+<img src="assets/bento.svg" width="100%" alt="18-year-old software engineer, B.Tech ECE at St. Xavier&#39;s University, Kolkata; 2.5 years building apps and utilities in Rust, C, C++, C#, Flutter, Kotlin, React Native and Python" />
 
-<div align="center">
-<img src="assets/divider.svg" alt="" width="100%">
-</div>
+<p align="center"><img src="assets/pinout.svg" width="100%" alt="Chip pinout of my stack" /></p>
 
-## Selected Projects
+## 2 · Block Diagram
 
-<div align="center">
+<img src="assets/pipeline.svg" width="100%" alt="Idea, AI draft, my manual audit, CI, ship; failed audits go back to drafting" />
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/peter14l/msix">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peter14l&repo=msix&bg_color=F5EBDD&title_color=493024&text_color=735F50&icon_color=A47755&border_color=D8C1A5&border_radius=16" alt="msix repository" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/peter14l/aqi_app">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peter14l&repo=aqi_app&bg_color=F5EBDD&title_color=493024&text_color=735F50&icon_color=A47755&border_color=D8C1A5&border_radius=16" alt="aqi_app repository" width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/peter14l/ASI">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peter14l&repo=ASI&bg_color=F5EBDD&title_color=493024&text_color=735F50&icon_color=A47755&border_color=D8C1A5&border_radius=16" alt="ASI repository" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/peter14l/notespark">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peter14l&repo=notespark&bg_color=F5EBDD&title_color=493024&text_color=735F50&icon_color=A47755&border_color=D8C1A5&border_radius=16" alt="notespark repository" width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/peter14l/public-apis">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=peter14l&repo=public-apis&bg_color=F5EBDD&title_color=493024&text_color=735F50&icon_color=A47755&border_color=D8C1A5&border_radius=16" alt="public-apis repository" width="100%">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=peter14l&layout=compact&bg_color=F5EBDD&title_color=493024&text_color=735F50&border_color=D8C1A5&border_radius=16" alt="Most used languages" width="100%">
-    </td>
-  </tr>
-</table>
+> **Application note:** *beyond blind vibe coding*. AI may draft the code, but I own every line that ships.
 
-</div>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## GitHub Statistics
+## 3 · Latest Fabrication Lot
 
-<div align="center">
+*The five parts most recently off my bench. These cards rewrite themselves.*
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=peter14l&show_icons=true&bg_color=F5EBDD&title_color=493024&text_color=735F50&icon_color=A47755&border_color=D8C1A5&border_radius=16&rank_icon=github" alt="GitHub statistics" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <img src="https://streak-stats.demolab.com?user=peter14l&background=F5EBDD&border=D8C1A5&stroke=D8C1A5&ring=A47755&fire=8B5E3C&currStreakNum=493024&sideNums=493024&currStreakLabel=A47755&sideLabels=735F50&dates=9A8979&border_radius=16" alt="Contribution streak" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=peter14l&bg_color=F5EBDD&color=493024&line=A47755&point=2B1B14&area=true&area_color=D8C1A5&hide_border=true&radius=16&title_color=493024" alt="Contribution activity graph" width="100%">
-    </td>
-  </tr>
-</table>
+<!-- FAB:START -->
+<a href="https://github.com/peter14l/quantum-signature-lab"><img src="assets/lots/lot-1.svg?v=ebba9aef" width="100%" alt="quantum-signature-lab"></a>
+<a href="https://github.com/peter14l/firebase-google-signin-bootstrap"><img src="assets/lots/lot-2.svg?v=207fb05e" width="100%" alt="firebase-google-signin-bootstrap"></a>
+<a href="https://github.com/peter14l/pincheck"><img src="assets/lots/lot-3.svg?v=36d956b0" width="100%" alt="pincheck"></a>
+<a href="https://github.com/peter14l/SSDGuardian"><img src="assets/lots/lot-4.svg?v=3274b15a" width="100%" alt="SSDGuardian"></a>
+<a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI"><img src="assets/lots/lot-5.svg?v=32b4edc7" width="100%" alt="Lenovo-LOQ-15IRX9-OpenCore-EFI"></a>
+<!-- FAB:END -->
 
-</div>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## Contribution Activity
+## 4 · Fault Analysis
 
-<div align="center">
+This countdown should stop after zero. It never does. Why?
 
-<i>Every contribution tells a story.</i>
+```c
+for (uint8_t i = 10; i >= 0; i--) {
+    set_led(i);
+}
+```
+
+<details>
+<summary><b>Probe the fault</b></summary>
+<br>
+
+`uint8_t` can't be negative, so `i >= 0` is always true. After 0 it wraps to 255 and keeps going. One fix:
+
+```c
+for (uint8_t i = 11; i-- > 0; ) {
+    set_led(i);
+}
+```
+
+Found it before opening this? We should build something together.
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 5 · Telemetry
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=peter14l&show_icons=true&bg_color=2B1B14&title_color=F2B880&text_color=F5EBDD&icon_color=A47755&hide_border=true" alt="GitHub statistics" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=peter14l&background=2B1B14&ring=A47755&fire=F2B880&currStreakNum=F5EBDD&sideNums=F5EBDD&currStreakLabel=F2B880&sideLabels=D8C1A5&dates=A47755&hide_border=true" alt="Contribution streak" />
+</p>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=peter14l&bg_color=2B1B14&color=D8C1A5&line=F2B880&point=F5EBDD&area=true&area_color=A47755&hide_border=true" alt="Contribution activity graph" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/peter14l/peter14l/output/github-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/peter14l/peter14l/output/github-snake.svg" alt="Contribution snake" width="100%">
 </picture>
 
-</div>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## Connect
+## 6 · Ordering Information
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/shreyassengupta2501/"><img src="https://img.shields.io/badge/LinkedIn-Shreyas_Sengupta-A47755?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/peter14l?tab=repositories"><img src="https://img.shields.io/badge/Full_catalogue-All_repos-493024?style=for-the-badge&logo=github" alt="All repositories" /></a>
+</p>
 
-<a href="https://github.com/peter14l">
-  <img src="https://img.shields.io/badge/GitHub-peter14l-493024?style=for-the-badge&logo=github&logoColor=F5EBDD" alt="GitHub">
-</a>
-<a href="https://www.linkedin.com/in/shreyassengupta2501/">
-  <img src="https://img.shields.io/badge/LinkedIn-Shreyas_Sengupta-A47755?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn">
-</a>
-
-<br><br>
-
-<img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
-
-</div>
+<img src="assets/footer.svg" width="100%" alt="End of datasheet" />
