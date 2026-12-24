@@ -7,6 +7,7 @@ MIDNIGHT + AMBER GITHUB PROFILE
 
 The README expects these paths: assets/header.svg, assets/bento.svg, assets/divider.svg, assets/footer.svg.
 The snake workflow publishes github-snake.svg and github-snake-dark.svg to the output branch.
+.github/workflows/update-lots.yml runs scripts/update_repos.py daily to refresh the five lot cards.
 
 PALETTE (3 colors)
 #0E1726 midnight navy: surfaces

@@ -1,0 +1,35 @@
+name: Refresh latest fabrication lots
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-lots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Regenerate lot cards from recent repos
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_repos.py
+
+      - name: Commit refreshed cards
+        run: |
+          if [ -n "$(git status --porcelain -- README.md assets/lots)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md assets/lots
+            git commit -m "chore: refresh fabrication lot cards [skip ci]"
+            git push origin main
+          else
+            echo "Lot cards are already up to date."
+          fi
