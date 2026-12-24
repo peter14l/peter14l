@@ -1,4 +1,7 @@
-"""Rewrite the README block with the 5 most recently pushed public, non-fork repos."""
+"""Rewrite the README block with the 5 most recently pushed public, non-fork repos.
+
+Palette: #2B1B14 (chocolate), #D98A4E (copper), #F5EBDD (cream).
+"""
 import hashlib, html, json, os, re, textwrap, urllib.request
 
 USER = os.environ.get("GH_USER", "peter14l")
@@ -20,17 +23,17 @@ def fetch():
 def card(i, r):
     d = " ".join((r["description"] or "Fresh off the bench. Datasheet pending.").split())
     lines = textwrap.wrap(d, 92)[:2]
-    body = "".join(f'<text x="96" y="{66 + n * 20}" font-size="14" fill="#D8C1A5">{html.escape(t)}</text>'
+    body = "".join(f'<text x="96" y="{66 + n * 20}" font-size="14" fill="#F5EBDD" fill-opacity=".72">{html.escape(t)}</text>'
                    for n, t in enumerate(lines))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 118" font-family="ui-monospace,Menlo,Consolas,monospace">
 <style>.s{{stroke-dasharray:60 2000;animation:s 5s linear infinite {i * .4}s}}@keyframes s{{from{{stroke-dashoffset:2060}}to{{stroke-dashoffset:0}}}}@media (prefers-reduced-motion:reduce){{.s{{display:none}}}}</style>
-<rect x="2" y="2" width="896" height="114" rx="14" fill="#2B1B14" stroke="#735F50"/>
-<rect class="s" x="2" y="2" width="896" height="114" rx="14" fill="none" stroke="#F2B880" stroke-width="3"/>
-<text x="46" y="70" font-size="30" text-anchor="middle" fill="#A47755">0{i}</text>
+<rect x="2" y="2" width="896" height="114" rx="14" fill="#2B1B14" stroke="#D98A4E" stroke-opacity=".4"/>
+<rect class="s" x="2" y="2" width="896" height="114" rx="14" fill="none" stroke="#D98A4E" stroke-width="3"/>
+<text x="46" y="70" font-size="30" text-anchor="middle" fill="#D98A4E">0{i}</text>
 <text x="96" y="38" font-size="19" font-weight="700" fill="#F5EBDD">{html.escape(r["name"])}</text>
 {body}
-<text x="872" y="36" font-size="13" text-anchor="end" fill="#F2B880">{html.escape(r["language"] or "mixed")}</text>
-<text x="872" y="102" font-size="12" text-anchor="end" fill="#A47755">pushed {r["pushed_at"][:10]}</text></svg>'''
+<text x="872" y="36" font-size="13" text-anchor="end" fill="#D98A4E">{html.escape(r["language"] or "mixed")}</text>
+<text x="872" y="102" font-size="12" text-anchor="end" fill="#D98A4E">pushed {r["pushed_at"][:10]}</text></svg>'''
 
 
 def render(repos):

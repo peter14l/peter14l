@@ -7,3 +7,8 @@ CHOCOLATE & BEIGE GITHUB PROFILE
 
 The README expects these paths: assets/header.svg, assets/bento.svg, assets/divider.svg, assets/footer.svg.
 The snake workflow publishes github-snake.svg and github-snake-dark.svg to the output branch.
+
+PALETTE (3 colors)
+#2B1B14 chocolate: surfaces
+#D98A4E copper: borders, accents, highlights
+#F5EBDD cream: primary and secondary text (opacity for hierarchy)
