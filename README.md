@@ -33,11 +33,11 @@
 *The five parts most recently off my bench. These cards rewrite themselves.*
 
 <!-- FAB:START -->
-<a href="https://github.com/peter14l/quantum-signature-lab"><img src="assets/lots/lot-1.svg?v=9f77ed13" width="100%" alt="quantum-signature-lab"></a>
-<a href="https://github.com/peter14l/firebase-google-signin-bootstrap"><img src="assets/lots/lot-2.svg?v=f2fc3235" width="100%" alt="firebase-google-signin-bootstrap"></a>
-<a href="https://github.com/peter14l/pincheck"><img src="assets/lots/lot-3.svg?v=d2852cd3" width="100%" alt="pincheck"></a>
-<a href="https://github.com/peter14l/SSDGuardian"><img src="assets/lots/lot-4.svg?v=e798a999" width="100%" alt="SSDGuardian"></a>
-<a href="https://github.com/peter14l/Lenovo-LOQ-15IRX9-OpenCore-EFI"><img src="assets/lots/lot-5.svg?v=b5354192" width="100%" alt="Lenovo-LOQ-15IRX9-OpenCore-EFI"></a>
+<a href="https://github.com/peter14l/oasis"><img src="assets/lots/lot-1.svg?v=7cf83018" width="100%" alt="oasis"></a>
+<a href="https://github.com/peter14l/immersive-threejs-websites"><img src="assets/lots/lot-2.svg?v=78169a10" width="100%" alt="immersive-threejs-websites"></a>
+<a href="https://github.com/peter14l/quantum-signature-lab"><img src="assets/lots/lot-3.svg?v=7ed45d57" width="100%" alt="quantum-signature-lab"></a>
+<a href="https://github.com/peter14l/firebase-google-signin-bootstrap"><img src="assets/lots/lot-4.svg?v=21d6511c" width="100%" alt="firebase-google-signin-bootstrap"></a>
+<a href="https://github.com/peter14l/pincheck"><img src="assets/lots/lot-5.svg?v=0d4c255b" width="100%" alt="pincheck"></a>
 <!-- FAB:END -->
 
 <img src="assets/divider.svg" width="100%" alt="" />
