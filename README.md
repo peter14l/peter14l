@@ -33,7 +33,7 @@
 *The five parts most recently off my bench. These cards rewrite themselves.*
 
 <!-- FAB:START -->
-<a href="https://github.com/peter14l/oasis"><img src="assets/lots/lot-1.svg?v=7cf83018" width="100%" alt="oasis"></a>
+<a href="https://github.com/peter14l/oasis"><img src="assets/lots/lot-1.svg?v=1dbb15ba" width="100%" alt="oasis"></a>
 <a href="https://github.com/peter14l/immersive-threejs-websites"><img src="assets/lots/lot-2.svg?v=78169a10" width="100%" alt="immersive-threejs-websites"></a>
 <a href="https://github.com/peter14l/quantum-signature-lab"><img src="assets/lots/lot-3.svg?v=7ed45d57" width="100%" alt="quantum-signature-lab"></a>
 <a href="https://github.com/peter14l/firebase-google-signin-bootstrap"><img src="assets/lots/lot-4.svg?v=21d6511c" width="100%" alt="firebase-google-signin-bootstrap"></a>
