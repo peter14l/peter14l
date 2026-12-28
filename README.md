@@ -33,11 +33,11 @@
 *The five parts most recently off my bench. These cards rewrite themselves.*
 
 <!-- FAB:START -->
-<a href="https://github.com/peter14l/oasis"><img src="assets/lots/lot-1.svg?v=1dbb15ba" width="100%" alt="oasis"></a>
-<a href="https://github.com/peter14l/immersive-threejs-websites"><img src="assets/lots/lot-2.svg?v=78169a10" width="100%" alt="immersive-threejs-websites"></a>
-<a href="https://github.com/peter14l/quantum-signature-lab"><img src="assets/lots/lot-3.svg?v=7ed45d57" width="100%" alt="quantum-signature-lab"></a>
-<a href="https://github.com/peter14l/firebase-google-signin-bootstrap"><img src="assets/lots/lot-4.svg?v=21d6511c" width="100%" alt="firebase-google-signin-bootstrap"></a>
-<a href="https://github.com/peter14l/pincheck"><img src="assets/lots/lot-5.svg?v=0d4c255b" width="100%" alt="pincheck"></a>
+<a href="https://github.com/peter14l/ludo-3d"><img src="assets/lots/lot-1.svg?v=f14b1b1d" width="100%" alt="ludo-3d"></a>
+<a href="https://github.com/peter14l/m3-expressive-compose"><img src="assets/lots/lot-2.svg?v=fc05599c" width="100%" alt="m3-expressive-compose"></a>
+<a href="https://github.com/peter14l/oasis"><img src="assets/lots/lot-3.svg?v=cf2efc1f" width="100%" alt="oasis"></a>
+<a href="https://github.com/peter14l/immersive-threejs-websites"><img src="assets/lots/lot-4.svg?v=062b4c92" width="100%" alt="immersive-threejs-websites"></a>
+<a href="https://github.com/peter14l/quantum-signature-lab"><img src="assets/lots/lot-5.svg?v=a273f73b" width="100%" alt="quantum-signature-lab"></a>
 <!-- FAB:END -->
 
 <img src="assets/divider.svg" width="100%" alt="" />
