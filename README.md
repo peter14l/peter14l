@@ -33,11 +33,11 @@
 *The five parts most recently off my bench. These cards rewrite themselves.*
 
 <!-- FAB:START -->
-<a href="https://github.com/peter14l/ludo-3d"><img src="assets/lots/lot-1.svg?v=2a78a91c" width="100%" alt="ludo-3d"></a>
-<a href="https://github.com/peter14l/portfolio_v2"><img src="assets/lots/lot-2.svg?v=60aaf25b" width="100%" alt="portfolio_v2"></a>
-<a href="https://github.com/peter14l/unzipper"><img src="assets/lots/lot-3.svg?v=db12234d" width="100%" alt="unzipper"></a>
-<a href="https://github.com/peter14l/m3-expressive-compose"><img src="assets/lots/lot-4.svg?v=00d7493d" width="100%" alt="m3-expressive-compose"></a>
-<a href="https://github.com/peter14l/oasis"><img src="assets/lots/lot-5.svg?v=1bf7a520" width="100%" alt="oasis"></a>
+<a href="https://github.com/peter14l/blood-mac-browser"><img src="assets/lots/lot-1.svg?v=17e5f9af" width="100%" alt="blood-mac-browser"></a>
+<a href="https://github.com/peter14l/ludo-3d"><img src="assets/lots/lot-2.svg?v=b3798d5c" width="100%" alt="ludo-3d"></a>
+<a href="https://github.com/peter14l/portfolio_v2"><img src="assets/lots/lot-3.svg?v=f390a46b" width="100%" alt="portfolio_v2"></a>
+<a href="https://github.com/peter14l/unzipper"><img src="assets/lots/lot-4.svg?v=449a1ece" width="100%" alt="unzipper"></a>
+<a href="https://github.com/peter14l/m3-expressive-compose"><img src="assets/lots/lot-5.svg?v=89e5b0f0" width="100%" alt="m3-expressive-compose"></a>
 <!-- FAB:END -->
 
 <img src="assets/divider.svg" width="100%" alt="" />
